@@ -1,0 +1,18 @@
+# дані GroupLens
+data/
+
+# результати запуску
+*.npz
+best_params.json
+*.png
+
+__pycache__/
+*.pyc
+.venv/
+venv/
+.idea/
+.vscode/
+.DS_Store
+
+# локальні допоміжні скрипти
+_local/
